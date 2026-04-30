@@ -1,0 +1,301 @@
+================================================================================
+                        VIRAL HOOKS LIBRARY — EdTech India
+                     (Placements, Coding, AI Jobs, High Salary)
+================================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 1: INPUT ANALYSIS — Top-Performing Insights
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Input Titles Analyzed:
+  1. "How I got 20 LPA job in 3 months"
+  2. "DSA roadmap for placements"
+  3. "Stop doing this if you want a job"
+  4. "Learn coding in 30 days"
+  5. "Biggest mistake students make"
+
+Performance Breakdown:
+┌──────────────────────────────────────┬────────────┬──────────────────────────┐
+│ Title                                │ Trigger    │ Why It Works             │
+├──────────────────────────────────────┼────────────┼──────────────────────────┤
+│ How I got 20 LPA job in 3 months     │ Money+Speed│ Concrete number + time   │
+│ DSA roadmap for placements           │ Curiosity  │ Clear path, saves effort │
+│ Stop doing this if you want a job    │ Fear       │ Loss aversion, warning   │
+│ Learn coding in 30 days              │ Speed      │ Quick transformation      │
+│ Biggest mistake students make        │ Fear       │ Fear of failure, relatable│
+└──────────────────────────────────────┴────────────┴──────────────────────────┘
+
+Key Insight: The strongest hooks combine TWO triggers (Money+Speed, Fear+Urgency).
+The weakest hook is "DSA roadmap for placements" — too informational, no emotion.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 2: EXTRACTED HOOKS (From Input Titles)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  H1. "20 LPA in 3 months — here's exactly how."
+  H2. "This DSA roadmap got me into Google."
+  H3. "Stop this one habit or stay unemployed."
+  H4. "Zero to coder in 30 days — no cap."
+  H5. "This mistake cost me my dream placement."
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 3: PATTERN ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Common Power Words:
+  💰 Money:    LPA, salary, package, crore, income, paid, earning
+  ⚡ Speed:    days, months, hours, fast, quick, instantly, overnight
+  😱 Fear:     mistake, wrong, stop, never, fail, reject, worst, avoid
+  🔍 Curiosity: secret, nobody, hidden, truth, real reason, actually, how
+
+Emotional Triggers Ranked (by engagement potential):
+  1. Fear of Missing Out (FOMO)     — "Everyone is doing this except you"
+  2. Salary Shock                   — "₹50 LPA without DSA?"
+  3. Contrarian Take                — "College is scamming you"
+  4. Identity Attack                — "You're not a real developer if..."
+  5. Time Pressure                  — "You have 6 months left"
+
+Hook Formulas Identified:
+  F1. [Result] in [Time] — here's how.
+  F2. Stop [mistake] if you want [result].
+  F3. [Company] rejected me because of [reason].
+  F4. This [skill] got me [salary] — not [expected skill].
+  F5. [Number]% students fail because of this.
+  F6. I [result] without [expected requirement].
+  F7. Nobody talks about this [topic] truth.
+  F8. [Time] left before [deadline] — do this NOW.
+  F9. [Salary] package — and I'm a [surprising background].
+  F10. Your [common action] is destroying your [goal].
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 4: REUSABLE TEMPLATES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Variables: [salary], [time], [skill], [mistake], [company], [result], [number]
+
+TEMPLATE 01 — Salary Shock
+  "[salary] package — I only learned [skill]."
+
+TEMPLATE 02 — Speed Promise
+  "[skill] in [time] — complete roadmap inside."
+
+TEMPLATE 03 — Fear Warning
+  "Stop [mistake] or forget [result] forever."
+
+TEMPLATE 04 — Curiosity Gap
+  "[company] doesn't care about [skill]. Here's what matters."
+
+TEMPLATE 05 — Social Proof
+  "[number] students used this — [result] guaranteed."
+
+TEMPLATE 06 — Contrarian
+  "[skill] is dead. Learn [skill] instead."
+
+TEMPLATE 07 — Identity Challenge
+  "You'll stay at [salary] if you keep [mistake]."
+
+TEMPLATE 08 — FOMO Trigger
+  "Everyone getting [result] knows this [skill] secret."
+
+TEMPLATE 09 — Regret Hook
+  "I wasted [time] on [mistake]. Don't repeat this."
+
+TEMPLATE 10 — Insider Knowledge
+  "[company] interview hack nobody tells you."
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 5: 30 NEW VIRAL HOOKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+--- 💰 MONEY HOOKS (Salary / Package) ---
+
+  1.  "₹40 LPA and I never touched competitive programming."
+  2.  "My friend earns ₹25 LPA — knows zero DSA."
+  3.  "₹12 LPA to ₹50 LPA — one skill changed everything."
+  4.  "Freshers earning ₹30 LPA aren't smarter than you."
+  5.  "₹8 LPA is the new minimum. Still settling?"
+  6.  "This ₹0 course got me a ₹20 LPA offer."
+
+--- ⚡ SPEED HOOKS (Fast Results / Time) ---
+
+  7.  "Placed in 45 days — here's my exact plan."
+  8.  "I cracked FAANG prep in 2 months flat."
+  9.  "Learn system design in one weekend seriously."
+  10. "60 days to your first tech job — start today."
+  11. "This 7-day Python sprint changed my career."
+  12. "From zero coding to offer letter in 90 days."
+
+--- 😱 FEAR HOOKS (Mistakes / Loss / Warning) ---
+
+  13. "Your resume is getting auto-rejected. Here's why."
+  14. "This coding habit is killing your placement chances."
+  15. "3 reasons you'll never clear a tech interview."
+  16. "Stop grinding LeetCode blindly — it's not working."
+  17. "Tier-3 college? This mistake will destroy your career."
+  18. "HR rejected 500 resumes today. Was yours one?"
+
+--- 🔍 CURIOSITY HOOKS (Secrets / Unknown) ---
+
+  19. "Google hiring managers look for this one thing."
+  20. "The real reason toppers fail placement interviews."
+  21. "Nobody tells you this about off-campus placements."
+  22. "This AI tool replaced my 6 months of studying."
+  23. "Secret: Companies don't care about your CGPA anymore."
+  24. "What ₹1 crore package holders do differently."
+
+--- 🔥 CONTRARIAN / SPICY HOOKS ---
+
+  25. "B.Tech is a scam if you do this wrong."
+  26. "DSA won't get you a job in 2026. This will."
+  27. "Your college is lying about placement statistics."
+  28. "Unpopular opinion: Side projects > LeetCode for jobs."
+  29. "AI will replace coders who ignore this skill."
+  30. "MBA after engineering? Biggest career trap explained."
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 6: CONTENT IDEAS + SCRIPTS (Top 5 Hooks)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+================================================================================
+CONTENT #1 — Hook: "₹40 LPA and I never touched competitive programming."
+================================================================================
+
+📱 Reel Idea:
+   Face-to-camera, shocked expression → text overlay with hook →
+   cut to screen recording showing offer letter (blurred) →
+   reveal the actual skill stack.
+
+🎬 Script (25 sec):
+   "Log yeh sochte hain ki ₹40 LPA lene ke liye competitive programming
+   zaroori hai. Maine kabhi CodeChef ya Codeforces nahi kiya. Seriously.
+   Maine sirf 3 cheezein ki — system design seekha, real projects banaye,
+   aur open source mein contribute kiya. Bas. Companies ko problem solvers
+   chahiye, not contest winners. Comment karo 'ROADMAP' — main tumhe
+   exact plan bhejunga."
+
+📣 CTA:
+   "Comment 'ROADMAP' for the free plan 👇"
+   (Drives comments → boosts algorithm)
+
+================================================================================
+CONTENT #2 — Hook: "Your resume is getting auto-rejected. Here's why."
+================================================================================
+
+📱 Reel Idea:
+   Split screen: LEFT = bad resume, RIGHT = good resume.
+   Red X marks appearing on the bad one, green checks on the good one.
+   Fast-paced, text overlays with each mistake.
+
+🎬 Script (22 sec):
+   "Tumhara resume ATS software se auto-reject ho raha hai aur tumhe
+   pata bhi nahi. Mistake #1 — fancy design templates. ATS parse nahi
+   kar pata. Mistake #2 — skills section mein 'hard worker' likha hai.
+   Useless. Mistake #3 — no numbers. '50% improvement' likho, not
+   'improved performance'. Link in bio — free ATS-friendly template."
+
+📣 CTA:
+   "Save this reel before your next application 🔖"
+   (Drives saves → strongest algorithm signal)
+
+================================================================================
+CONTENT #3 — Hook: "DSA won't get you a job in 2026. This will."
+================================================================================
+
+📱 Reel Idea:
+   Controversial opener with text on screen → creator explains with
+   conviction → ends with a bold prediction. Use trending audio softly
+   in background.
+
+🎬 Script (28 sec):
+   "Hot take — DSA alone won't get you a job in 2026. Hear me out.
+   Companies ab AI-integrated roles hire kar rahi hain. Tumhe chahiye —
+   prompt engineering, LLM fine-tuning basics, aur AI tool integration.
+   DSA foundation hai, lekin usse upar uthna padega. Jo log abhi AI
+   skills build kar rahe hain — woh 2026 mein ₹30+ LPA lenge. Baaki
+   log compete karenge ₹6 LPA ke liye. Follow karo — daily AI job tips."
+
+📣 CTA:
+   "Follow for daily AI career tips 🚀"
+   (Drives follows → builds audience)
+
+================================================================================
+CONTENT #4 — Hook: "Placed in 45 days — here's my exact plan."
+================================================================================
+
+📱 Reel Idea:
+   Day-by-day calendar animation showing what to study each week.
+   Clean, minimal design. Each week pops in with a skill/topic.
+
+🎬 Script (30 sec):
+   "45 din mein placement crack kiya — yeh raha exact plan.
+   Week 1-2: Arrays, Strings, basic DSA — 3 problems daily.
+   Week 3-4: Trees, Graphs, DP — patterns samjho, ratta mat lagao.
+   Week 5: System design basics + 2 solid projects deploy karo.
+   Week 6: Mock interviews daily. Har din ek company ka past paper solve
+   karo. Week 6 ke end tak — you're ready. Maine exactly yehi kiya.
+   Screenshot save karo. Phir bolna — 'kal se start karunga'."
+
+📣 CTA:
+   "Share with your placement buddy 👥"
+   (Drives shares → expands reach)
+
+================================================================================
+CONTENT #5 — Hook: "This AI tool replaced my 6 months of studying."
+================================================================================
+
+📱 Reel Idea:
+   Screen recording showing the AI tool in action, with creator's
+   voice over. Show a before/after of study time.
+
+🎬 Script (25 sec):
+   "Yeh ek AI tool hai jisne meri 6 mahine ki padhai 2 weeks mein
+   karwa di. Naam hai — Cursor + Claude combo. Maine isse apne projects
+   build kiye, bugs fix kiye, aur interview prep ki. Roz 3 ghante AI
+   ke saath coding karna = 10 ghante akele padhne se zyada effective.
+   But sun — AI tool use karna skill hai. Blindly copy-paste karne wale
+   fail honge. Seekhne wale jet speed se grow karenge."
+
+📣 CTA:
+   "Double tap if you use AI for coding 🤖"
+   (Drives likes → quick engagement signal)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BONUS: 10 STORY/CAROUSEL HOOKS (Instagram & LinkedIn)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  S1.  "₹50 LPA roadmap in one slide. Save it."
+  S2.  "I mass-applied to 200 companies. Here's what happened."
+  S3.  "5 websites that replace ₹1 lakh courses — free."
+  S4.  "Day in my life as a ₹35 LPA SDE at Flipkart."
+  S5.  "Interview ke din yeh mat karna — instant reject."
+  S6.  "Tier-3 to FAANG — the ugly truth nobody shares."
+  S7.  "Rate my resume — before vs after (shocking)."
+  S8.  "3 GitHub repos that scream 'HIRE ME' to recruiters."
+  S9.  "2026 tech hiring trends — adapt or get left behind."
+  S10. "I asked ChatGPT to prepare me for Google interview."
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK REFERENCE: HOOK FORMULA CHEAT SHEET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ [Big Number] + [Short Time] + "here's how"
+  ✅ "Stop [common action]" + consequence
+  ✅ "[Company] doesn't care about [expected thing]"
+  ✅ "I [achieved result] without [expected requirement]"
+  ✅ "[Percentage] fail because of [one thing]"
+  ✅ "Nobody tells you [insider knowledge]"
+  ✅ "[Trending topic] will [bold prediction]"
+  ✅ "This [free resource] > [expensive alternative]"
+
+  ❌ AVOID: Generic ("Learn DSA"), No emotion, No numbers, Too long (>12 words)
+
+================================================================================
+                              END OF HOOKS LIBRARY
+================================================================================
